@@ -10,6 +10,6 @@ https://muuttuja.org/tomenet/howto-install-sdl.txt
 Compiled server for Windows by tokariew:  
 https://www.tomenet.eu/phpBB3/viewtopic.php?f=15&t=586
 
-Also you need regex lib for your compiler. I use i686-w64-mingw32 and compiled pcre2 for regex support.  
+Also you need regex lib for your compiler. I use i686-w64-mingw32(for cross-compiling) and compiled pcre2 for regex support.  
 https://www.pcre.org/  
 Also i had to create symlink for regex.h on pcre2posix.h in my /usr/i686-w64-mingw32/include directory.
