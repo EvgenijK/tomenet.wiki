@@ -1,4 +1,4 @@
-General installation guide:  
+General installation guide from the tomeNET Guide:  
 https://tomenet.eu/guide.php?chapter=2.1
 
 Another installation guide by Mikaelh:  
