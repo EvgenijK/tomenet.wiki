@@ -1,15 +1,15 @@
-General installation guide:
+General installation guide:  
 https://tomenet.eu/guide.php?chapter=2.1
 
-Another installation guide by Mikaelh:
+Another installation guide by Mikaelh:  
 https://muuttuja.org/tomenet/installation-linux.php
 
-Sound support for cross-compiling with MinGW on Linux(by Mikerlh):
+Sound support for cross-compiling with MinGW on Linux(by Mikerlh):  
 https://muuttuja.org/tomenet/howto-install-sdl.txt
 
-Compiled server for Windows by tokariew:
+Compiled server for Windows by tokariew:  
 https://www.tomenet.eu/phpBB3/viewtopic.php?f=15&t=586
 
-Also you need regex lib for your compiler. I use i686-w64-mingw32 and compiled pcre2 for regex support
-https://www.pcre.org/
+Also you need regex lib for your compiler. I use i686-w64-mingw32 and compiled pcre2 for regex support.  
+https://www.pcre.org/  
 Also i had to create symlimk for regex.h on pcre2posix.h in my /usr/i686-w64-mingw32/include directory.
