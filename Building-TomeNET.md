@@ -14,5 +14,5 @@ Also you need regex lib for your compiler. I use i686-w64-mingw32(for cross-comp
 https://www.pcre.org/  
 I had to create symlink for regex.h on pcre2posix.h in my /usr/i686-w64-mingw32/include directory.
 
-I had to build iconv for my compiler (i686-w64-mingw32)
+I had to build iconv for my compiler (i686-w64-mingw32) to build SDL_mixer
 https://www.gnu.org/software/libiconv/
